@@ -1,6 +1,7 @@
 import os, time
 from dotenv import load_dotenv
 from google import genai
+from google.genai import types
 
 load_dotenv()
 _client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
@@ -10,7 +11,7 @@ def call_llm(prompt: str, retries: int = 3) -> dict:
     for attempt in range(retries):
         try:
             t0 = time.time()
-            r = _client.models.generate_content(model=MODEL, contents=prompt)
+            r = _client.models.generate_content(model=MODEL, contents=prompt, config=types.GenerateContentConfig(temperature=0))
             u = r.usage_metadata
             return {
                 "text": r.text or "",

@@ -12,9 +12,9 @@ def parse(text):
     except json.JSONDecodeError:
         return None
 
-def main(prompt_file):
+def main(prompt_file, dataset="data/golden.json"):
     template = Path(prompt_file).read_text(encoding="utf-8")
-    cases = json.loads(Path("data/golden.json").read_text(encoding="utf-8"))
+    cases = json.loads(Path(dataset).read_text(encoding="utf-8"))
     results, correct, valid = [], 0, 0
     for c in cases:
         o = call_llm(template.replace("{ticket}", c["input"]))
@@ -42,10 +42,10 @@ def main(prompt_file):
         "total_out_tokens": sum(r["out_tokens"] for r in results),
     }
     print("\n", json.dumps(summary, indent=2))
-    out = Path("results") / f"{Path(prompt_file).stem}_{datetime.now():%Y%m%d_%H%M%S}.json"
+    out = Path("results") / f"{Path(prompt_file).stem}_{Path(dataset).stem}_{datetime.now():%Y%m%d_%H%M%S}.json"
     out.write_text(json.dumps({"prompt": prompt_file, "model": MODEL, **summary,
                                "results": results}, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"Saved: {out}")
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    main(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else "data/golden.json")

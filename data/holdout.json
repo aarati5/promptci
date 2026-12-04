@@ -1,0 +1,14 @@
+[
+  {"id": 1, "input": "The sign-in screen keeps refreshing before I can enter my details", "expected": "technical"},
+  {"id": 2, "input": "I need to replace the recovery email connected to my account", "expected": "account"},
+  {"id": 3, "input": "My saved address and profile information disappeared after logging in", "expected": "account"},
+  {"id": 4, "input": "The checkout page stops responding when I select my payment method", "expected": "technical"},
+  {"id": 5, "input": "The payment went through, but the confirmation screen never appeared", "expected": "billing"},
+  {"id": 6, "input": "The delivery address is incorrect and I also cannot access the tracking page", "expected": "shipping"},
+  {"id": 7, "input": "My profile is locked and the application is also running slowly", "expected": "account"},
+  {"id": 8, "input": "Mera refund nhi Aaya abhi tab aur order page open nhi ho raha app mein", "expected": "billing"},
+  {"id": 9, "input": "OTP aa hi nahi raha", "expected": "account"},
+  {"id": 10, "input": "Payment karte waqt website freeze ho gayi aur paise bhi kat gaye", "expected": "technical"},
+  {"id": 11, "input": "Where can I download my GST invoice?", "expected": "billing"},
+  {"id": 12, "input": "I received a completely different item from the one I ordered", "expected": "shipping"}
+]
