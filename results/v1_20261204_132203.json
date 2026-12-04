@@ -1,0 +1,84 @@
+{
+  "prompt": "prompts/v1.txt",
+  "model": "gemini-3.5-flash-lite",
+  "accuracy": 1.0,
+  "json_valid_rate": 1.0,
+  "avg_latency": 2.015,
+  "p95_latency": 2.687,
+  "total_in_tokens": 316,
+  "total_out_tokens": 36,
+  "results": [
+    {
+      "id": 1,
+      "input": "I was charged twice for my order this month",
+      "expected": "billing",
+      "predicted": "billing",
+      "ok": true,
+      "json_valid": true,
+      "latency": 2.401,
+      "in_tokens": 53,
+      "out_tokens": 6,
+      "raw": "{\"category\": \"billing\"}"
+    },
+    {
+      "id": 2,
+      "input": "App crashes when I open the settings page",
+      "expected": "technical",
+      "predicted": "technical",
+      "ok": true,
+      "json_valid": true,
+      "latency": 0.794,
+      "in_tokens": 52,
+      "out_tokens": 6,
+      "raw": "{\"category\": \"technical\"}"
+    },
+    {
+      "id": 3,
+      "input": "I forgot my password and the reset link is not coming",
+      "expected": "account",
+      "predicted": "account",
+      "ok": true,
+      "json_valid": true,
+      "latency": 2.793,
+      "in_tokens": 55,
+      "out_tokens": 6,
+      "raw": "{\"category\": \"account\"}"
+    },
+    {
+      "id": 4,
+      "input": "My parcel shows delivered but I never got it",
+      "expected": "shipping",
+      "predicted": "shipping",
+      "ok": true,
+      "json_valid": true,
+      "latency": 2.373,
+      "in_tokens": 53,
+      "out_tokens": 6,
+      "raw": "{\"category\": \"shipping\"}"
+    },
+    {
+      "id": 5,
+      "input": "Mera refund abhi tak nahi aaya",
+      "expected": "billing",
+      "predicted": "billing",
+      "ok": true,
+      "json_valid": true,
+      "latency": 2.687,
+      "in_tokens": 51,
+      "out_tokens": 6,
+      "raw": "{\"category\": \"billing\"}"
+    },
+    {
+      "id": 6,
+      "input": "Do you have a store in Pune?",
+      "expected": "other",
+      "predicted": "other",
+      "ok": true,
+      "json_valid": true,
+      "latency": 1.044,
+      "in_tokens": 52,
+      "out_tokens": 6,
+      "raw": "{\"category\": \"other\"}"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+import os, time
+from dotenv import load_dotenv
+from google import genai
+
+load_dotenv()
+_client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+MODEL = os.environ.get("MODEL_NAME", "gemini-3.5-flash-lite")
+
+def call_llm(prompt: str, retries: int = 3) -> dict:
+    for attempt in range(retries):
+        try:
+            t0 = time.time()
+            r = _client.models.generate_content(model=MODEL, contents=prompt)
+            u = r.usage_metadata
+            return {
+                "text": r.text or "",
+                "latency": round(time.time() - t0, 3),
+                "in_tokens": getattr(u, "prompt_token_count", 0) or 0,
+                "out_tokens": getattr(u, "candidates_token_count", 0) or 0,
+            }
+        except Exception as e:
+            print(f"  retry {attempt+1}: {e}")
+            time.sleep(5 * (attempt + 1))
+    return {"text": "", "latency": 0, "in_tokens": 0, "out_tokens": 0}
