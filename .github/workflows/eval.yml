@@ -1,0 +1,24 @@
+name: PromptCI
+
+on:
+  pull_request:
+    paths:
+      - "prompts/production.txt"
+      - "data/golden.json"
+  workflow_dispatch:
+
+jobs:
+  eval-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Run eval gate
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MODEL_NAME: ${{ secrets.MODEL_NAME }}
+        run: python ci_gate.py prompts/production.txt 0.90
