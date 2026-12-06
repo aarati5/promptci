@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "input": "I ordered a pair of running shoes on 28 November for Rs 2,499. The money was deducted from my UPI account but the order never showed in my orders page. I called my bank and they say the payment went to your company. Please confirm my order or refund me.",
+    "must_include": "2,499",
+    "prompt": "prompts/sum_s1.txt",
+    "summary": "The customer paid Rs 2,499 via UPI on 28 November for running shoes, but the order is missing and they want confirmation or a refund."
+  },
+  {
+    "id": 2,
+    "input": "Mera parcel 6 din pehle aana tha. Tracking mein bas 'in transit' dikh raha hai aur delivery wale ka number switch off hai.",
+    "must_include": "6 din",
+    "prompt": "prompts/sum_s1.txt",
+    "summary": "The customer reports that their parcel is delayed by 6 days, remains stuck 'in transit' on tracking, and the delivery person's phone is switched off."
+  },
+  {
+    "id": 3,
+    "input": "I ordered a wireless keyboard on 2 December for Rs 1,299. The payment was successful, but my oder confirmation hs not arrived. Please check whether the order was placed.",
+    "must_include": "Rs 1,299",
+    "prompt": "prompts/sum_s1.txt",
+    "summary": "The customer paid Rs 1,299 for a wireless keyboard on 2 December, but has not received an order confirmation."
+  },
+  {
+    "id": 4,
+    "input": "I ordered a wireless keyboard on 2 December for Rs 1,299. The payment was successful, but my order confirmation has not arrived. Please check whether the order was placed.",
+    "must_include": "Rs 1,299",
+    "prompt": "prompts/sum_s1.txt",
+    "summary": "The customer paid Rs 1,299 for a wireless keyboard on 2 December, but has not received an order confirmation."
+  },
+  {
+    "id": 5,
+    "input": "My account has been locked since yesterday morning. I tried resetting my password three times, but I still cannot access it. Please help me restore access.",
+    "must_include": "three times",
+    "prompt": "prompts/sum_s1.txt",
+    "summary": "The customer's account has been locked since yesterday morning, and three password reset attempts have failed to restore access."
+  },
+  {
+    "id": 6,
+    "input": "I purchased a blue backpack last week, but I received a black one instead. I need the correct product delivered as soon as possible. Please arrange an exchange.",
+    "must_include": "blue backpack",
+    "prompt": "prompts/sum_s1.txt",
+    "summary": "The customer received a black backpack instead of the blue one purchased last week and requests an immediate exchange."
+  },
+  {
+    "id": 7,
+    "input": "The mobile application closes whenever I open the order history page. I have restarted my phone twice, but the problem continues. Please fix this issue.",
+    "must_include": "order history",
+    "prompt": "prompts/sum_s1.txt",
+    "summary": "The mobile application crashes every time the customer opens the order history page, and restarting the phone twice has not fixed it."
+  },
+  {
+    "id": 8,
+    "input": "I requested a refund for my cancelled order on 30 November. The refund status says completed, but the amount is not reflected in my bank account. Please investigate.",
+    "must_include": "30 November",
+    "prompt": "prompts/sum_s1.txt",
+    "summary": "The customer is requesting an investigation because their cancelled order refund from 30 November shows as completed but is not in their bank account."
+  },
+  {
+    "id": 9,
+    "input": "My parcel was supposed to arrive yesterday, but the tracking page still shows that it is in transit. I need the package before my office trip on Monday.",
+    "must_include": "Monday",
+    "prompt": "prompts/sum_s1.txt",
+    "summary": "The customer's parcel, which was supposed to arrive yesterday, is still in transit, and they need it before their office trip on Monday."
+  },
+  {
+    "id": 10,
+    "input": "I cannot update the phone number connected to my profile. The save button does nothing when I click it. Please help me update my registered number.",
+    "must_include": "phone number",
+    "prompt": "prompts/sum_s1.txt",
+    "summary": "The customer cannot update their registered phone number because clicking the save button does not work."
+  },
+  {
+    "id": 11,
+    "input": "I purchased premium membership for Rs 799, but my account still shows the free plan. The payment receipt is available in my email. Please activate my membership.",
+    "must_include": "Rs 799",
+    "prompt": "prompts/sum_s1.txt",
+    "summary": "The customer paid Rs 799 for a premium membership, but their account still shows the free plan."
+  },
+  {
+    "id": 12,
+    "input": "Maine 29 November ko headphones order kiye the. Abhi tak parcel nahi aaya aur tracking mein bhi koi update nahi hai. Please mera delivery status check karo.",
+    "must_include": "29 November",
+    "prompt": "prompts/sum_s1.txt",
+    "summary": "The customer is asking to check the delivery status of headphones ordered on November 29, as the parcel and tracking have not updated."
+  },
+  {
+    "id": 13,
+    "input": "Mere account mein login nahi ho raha hai. Password sahi dalne ke baad bhi invalid password dikha raha hai. Mujhe apna account access karna hai.",
+    "must_include": "invalid password",
+    "prompt": "prompts/sum_s1.txt",
+    "summary": "The customer cannot log in to their account and receives an invalid password error despite entering the correct password."
+  },
+  {
+    "id": 14,
+    "input": "Maine Rs 2,500 payment kiya tha, lekin order confirm nahi hua. Bank se message bhi aa gaya ki paise deduct ho gaye hain. Please refund ya order confirmation do.",
+    "must_include": "Rs 2,500",
+    "prompt": "prompts/sum_s1.txt",
+    "summary": "The customer paid Rs 2,500 and the money was deducted, but the order is not confirmed, so they requested a refund or confirmation."
+  },
+  {
+    "id": 15,
+    "input": "Mera app kal raat se open nahi ho raha hai. Maine internet connection check kiya aur phone restart bhi kiya. Phir bhi same error aa raha hai. Please issue solve karo.",
+    "must_include": "kal raat",
+    "prompt": "prompts/sum_s1.txt",
+    "summary": "The customer's app has not been opening since last night despite checking their internet and restarting the phone."
+  },
+  {
+    "id": 16,
+    "input": "I ordered a laptop stand on 24 November and expected delivery was 27 November. My order ID is ORD78421, and the parcel is still showing as processing. I contacted support yesterday but received no useful update. Also, I recently changed my desk setup, bought a new chair, and have been working from home more often. Please tell me when the laptop stand will arrive.",
+    "must_include": "ORD78421",
+    "prompt": "prompts/sum_s1.txt",
+    "summary": "Ordered on 24 November with delivery expected by 27 November, order ORD78421 for a laptop stand is still processing without any useful update."
+  },
+  {
+    "id": 17,
+    "input": "I have been trying to get my refund for several days now. The original purchase was made on 18 November for Rs 3,499, and the support team has already asked me to wait twice. I also have other pending orders and recently updated my shopping preferences. None of that matters right now because I only need my refund. Please check the status.",
+    "must_include": "Rs 3,499",
+    "prompt": "prompts/sum_s1.txt",
+    "summary": "The customer is requesting a status update on their Rs 3,499 refund from an 18 November purchase after waiting several days."
+  },
+  {
+    "id": 18,
+    "input": "My mobile application has been freezing since the latest update released on 1 December. I use a Samsung phone and have already cleared the cache, reinstalled the app, and checked my internet connection. I also downloaded another shopping application recently and changed my wallpaper. Those things are unrelated to this problem. Please fix the freezing issue",
+    "must_include": "1 December",
+    "prompt": "prompts/sum_s1.txt",
+    "summary": "The user's Samsung mobile application has been freezing since the December 1 update, despite troubleshooting steps like clearing the cache and reinstalling."
+  },
+  {
+    "id": 19,
+    "input": "I ordered a smartwatch for Rs 4,999 on 3 December, but the invoice shows Rs 5,499. My order number is ORD90231. I also noticed an additional delivery fee of Rs 100. Please explain why the total amount is different and correct the invoice.",
+    "must_include": "Rs 5,499",
+    "prompt": "prompts/sum_s1.txt",
+    "summary": "The customer of order ORD90231 requests an invoice correction because the smartwatch ordered for Rs 4,999 shows Rs 5,499 plus a Rs 100 delivery fee."
+  },
+  {
+    "id": 20,
+    "input": "My parcel was shipped on 25 November and the tracking number is TRK556812. The delivery status changed to out for delivery on 28 November, but I never received it. Please check the parcel location.",
+    "must_include": "TRK556812",
+    "prompt": "prompts/sum_s1.txt",
+    "summary": "Parcel TRK556812, shipped on 25 November, has been stuck at \"out for delivery\" since 28 November and the customer requests its location."
+  }
+]
