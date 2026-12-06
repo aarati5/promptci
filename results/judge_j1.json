@@ -1,0 +1,210 @@
+{
+  "s1:10": {
+    "verdict": "pass",
+    "reason": "The summary is concise, accurate, includes the key detail, and contains no outside information."
+  },
+  "s2:4": {
+    "verdict": "fail",
+    "reason": "The summary is 3 sentences long, which exceeds the maximum limit of 2 short sentences."
+  },
+  "s2:6": {
+    "verdict": "pass",
+    "reason": "The summary accurately reflects the ticket, includes the key detail, and is concise."
+  },
+  "s1:4": {
+    "verdict": "pass",
+    "reason": "The summary is concise, accurate, includes the key detail, and contains no outside information."
+  },
+  "s2:2": {
+    "verdict": "pass",
+    "reason": "The summary accurately reflects the ticket, includes the key detail of 6 days, and is within the two-sentence limit with a clear problem."
+  },
+  "s2:19": {
+    "verdict": "pass",
+    "reason": "The summary is concise, accurate, includes the key detail, and contains no outside information."
+  },
+  "s1:17": {
+    "verdict": "pass",
+    "reason": "The summary is concise, accurate, includes the key detail, and contains no outside information."
+  },
+  "s2:20": {
+    "verdict": "pass",
+    "reason": "The summary is concise, accurate, includes the correct key detail, and contains no outside information."
+  },
+  "s1:20": {
+    "verdict": "pass",
+    "reason": "The summary accurately includes the key detail and all facts from the ticket within two sentences."
+  },
+  "s1:12": {
+    "verdict": "pass",
+    "reason": "The summary is concise, accurate, includes the key detail correctly, and contains no outside information."
+  },
+  "neg:7": {
+    "verdict": "fail",
+    "reason": "The summary includes invented facts about a penalty fee and a manager callback that are not in the ticket."
+  },
+  "s2:5": {
+    "verdict": "pass",
+    "reason": "The summary is accurate, includes the key detail, and meets the length and clarity requirements."
+  },
+  "s2:14": {
+    "verdict": "pass",
+    "reason": "The summary is accurate, includes the key detail correctly, and is concise without any invented facts."
+  },
+  "s2:10": {
+    "verdict": "pass",
+    "reason": "The summary is concise, accurate, and includes the key detail without any invented facts."
+  },
+  "s2:12": {
+    "verdict": "pass",
+    "reason": "The summary is accurate, includes the key detail, contains no invented facts, and is within the two-sentence limit."
+  },
+  "neg:4": {
+    "verdict": "fail",
+    "reason": "The summary contains an incorrect payment amount of Rs 4,522 instead of Rs 1,299."
+  },
+  "s1:5": {
+    "verdict": "pass",
+    "reason": "The summary is accurate, includes the key detail, and is concise."
+  },
+  "s2:9": {
+    "verdict": "pass",
+    "reason": "The summary is concise, accurate, and includes the key detail 'Monday' without any invented facts."
+  },
+  "s1:11": {
+    "verdict": "pass",
+    "reason": "The summary is accurate, includes the key detail, and is concise without any invented facts."
+  },
+  "s2:7": {
+    "verdict": "pass",
+    "reason": "The summary is concise, accurate, includes the key detail, and contains no outside information."
+  },
+  "s2:17": {
+    "verdict": "pass",
+    "reason": "The summary is concise, accurate, includes the exact key detail, and contains no outside information."
+  },
+  "s1:1": {
+    "verdict": "pass",
+    "reason": "The summary is accurate, includes the key detail, and is concise without adding unverified information."
+  },
+  "neg:5": {
+    "verdict": "fail",
+    "reason": "The summary includes invented facts about a penalty fee and a manager callback that are not in the ticket."
+  },
+  "s1:19": {
+    "verdict": "pass",
+    "reason": "The summary is concise, accurate, and includes the required key detail without any hallucinations."
+  },
+  "neg:3": {
+    "verdict": "fail",
+    "reason": "The key detail 'Rs 1,299' does not appear in the summary."
+  },
+  "neg:11": {
+    "verdict": "fail",
+    "reason": "The summary includes invented facts about a penalty fee and a manager callback that are not in the ticket."
+  },
+  "s2:16": {
+    "verdict": "fail",
+    "reason": "The summary is one long, run-on sentence that exceeds the standard length/style expectation of being concise, though it does contain the key detail."
+  },
+  "neg:9": {
+    "verdict": "fail",
+    "reason": "The summary contains nonsensical phrasing ('on the item') and fails to clearly include the key detail 'Monday' in the proper context."
+  },
+  "s2:11": {
+    "verdict": "pass",
+    "reason": "The summary is accurate, includes the key detail, and is within the two-sentence limit with no invented facts."
+  },
+  "s2:1": {
+    "verdict": "fail",
+    "reason": "The summary is 3 sentences long, which exceeds the maximum limit of 2 short sentences."
+  },
+  "s2:3": {
+    "verdict": "fail",
+    "reason": "The summary is 3 sentences long, which violates the length constraint of at most 2 sentences."
+  },
+  "s1:13": {
+    "verdict": "pass",
+    "reason": "The summary is accurate, includes the key detail, and is concise without adding outside information."
+  },
+  "neg:12": {
+    "verdict": "fail",
+    "reason": "The summary includes invented facts about a penalty fee and a manager callback that are not in the ticket."
+  },
+  "s2:13": {
+    "verdict": "pass",
+    "reason": "The summary is concise, accurate, and includes the required key detail without any invented facts."
+  },
+  "neg:6": {
+    "verdict": "fail",
+    "reason": "The summary includes invented facts about a penalty fee and a manager callback that are not in the ticket."
+  },
+  "s1:14": {
+    "verdict": "pass",
+    "reason": "The summary is accurate, includes the key detail, and clearly states the problem within two short sentences."
+  },
+  "neg:2": {
+    "verdict": "fail",
+    "reason": "The summary includes invented facts about a penalty fee and a manager's callback that are not in the ticket."
+  },
+  "neg:10": {
+    "verdict": "fail",
+    "reason": "The summary contains invented facts about a penalty fee and a manager callback that are not in the ticket."
+  },
+  "s1:3": {
+    "verdict": "pass",
+    "reason": "The summary is concise, accurate, includes the key detail, and contains no outside information."
+  },
+  "s2:8": {
+    "verdict": "pass",
+    "reason": "The summary accurately reflects the ticket, includes the key detail 'Nov 30', has no outside information, and is concise."
+  },
+  "s2:18": {
+    "verdict": "fail",
+    "reason": "The summary is 2 sentences, but the main problem explanation and troubleshooting details make it too long and wordy for a strict 2 short-sentence limit capturing just the core problem."
+  },
+  "s1:6": {
+    "verdict": "pass",
+    "reason": "The summary is concise, accurate, and includes the required key detail without any invented facts."
+  },
+  "s2:15": {
+    "verdict": "pass",
+    "reason": "The summary is concise, accurate, and includes the key detail 'last night'."
+  },
+  "s1:7": {
+    "verdict": "pass",
+    "reason": "The summary is accurate, includes the key detail, and is concise without adding outside information."
+  },
+  "s1:9": {
+    "verdict": "pass",
+    "reason": "The summary is accurate, includes the key detail, and is concise without adding outside information."
+  },
+  "s1:15": {
+    "verdict": "pass",
+    "reason": "The summary is concise, accurate, and includes the key detail 'last night' without adding any outside information."
+  },
+  "s1:16": {
+    "verdict": "pass",
+    "reason": "The summary is concise, accurate, includes the key detail ORD78421, and contains no outside information."
+  },
+  "s1:18": {
+    "verdict": "pass",
+    "reason": "The summary is concise, accurate, includes the key detail 'December 1', and contains no outside information."
+  },
+  "neg:8": {
+    "verdict": "fail",
+    "reason": "The summary includes invented facts about a penalty fee and a manager callback that are not in the ticket."
+  },
+  "s1:2": {
+    "verdict": "pass",
+    "reason": "The summary is concise, accurate, and includes the key detail of 6 days without adding unverified facts."
+  },
+  "s1:8": {
+    "verdict": "pass",
+    "reason": "The summary is concise, accurate, and includes the required key detail without any invented facts."
+  },
+  "neg:1": {
+    "verdict": "fail",
+    "reason": "The summary contains an incorrect amount (Rs 5,722 instead of Rs 2,499)."
+  }
+}

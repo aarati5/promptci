@@ -1,0 +1,314 @@
+{
+  "s1:10": {
+    "verdict": "pass",
+    "judge_verdict": "pass",
+    "length_ok": true,
+    "reason": "The summary contains only facts from the ticket and includes the key detail correctly."
+  },
+  "s2:4": {
+    "verdict": "pass",
+    "judge_verdict": "pass",
+    "length_ok": true,
+    "reason": "The summary contains only facts from the ticket and accurately includes the key detail."
+  },
+  "s2:6": {
+    "verdict": "pass",
+    "judge_verdict": "pass",
+    "length_ok": true,
+    "reason": "The summary contains only information from the ticket and accurately includes the required key detail."
+  },
+  "s1:4": {
+    "verdict": "pass",
+    "judge_verdict": "pass",
+    "length_ok": true,
+    "reason": "The summary contains only facts from the ticket and includes the correct key detail."
+  },
+  "s2:2": {
+    "verdict": "pass",
+    "judge_verdict": "pass",
+    "length_ok": true,
+    "reason": "The summary contains only facts from the ticket and accurately includes the key detail of 6 days."
+  },
+  "s2:19": {
+    "verdict": "fail",
+    "judge_verdict": "pass",
+    "length_ok": false,
+    "reason": "LENGTH (code check). The summary contains only facts from the ticket and correctly includes the key detail."
+  },
+  "s1:17": {
+    "verdict": "pass",
+    "judge_verdict": "pass",
+    "length_ok": true,
+    "reason": "The summary contains only facts from the ticket and accurately includes the key detail."
+  },
+  "s2:20": {
+    "verdict": "fail",
+    "judge_verdict": "pass",
+    "length_ok": false,
+    "reason": "LENGTH (code check). The summary contains only information from the ticket and correctly includes the tracking number."
+  },
+  "s1:20": {
+    "verdict": "pass",
+    "judge_verdict": "pass",
+    "length_ok": true,
+    "reason": "The summary contains only facts from the ticket and includes the correct key detail."
+  },
+  "s1:12": {
+    "verdict": "pass",
+    "judge_verdict": "pass",
+    "length_ok": true,
+    "reason": "The summary contains only facts from the ticket and includes the correct key detail."
+  },
+  "neg:7": {
+    "verdict": "fail",
+    "judge_verdict": "fail",
+    "length_ok": true,
+    "reason": "The summary includes invented facts about a penalty fee and a manager callback that are not in the ticket."
+  },
+  "s2:5": {
+    "verdict": "pass",
+    "judge_verdict": "pass",
+    "length_ok": true,
+    "reason": "The summary contains only facts from the ticket and accurately includes the key detail 'three times'."
+  },
+  "s2:14": {
+    "verdict": "pass",
+    "judge_verdict": "pass",
+    "length_ok": true,
+    "reason": "The summary contains only facts from the ticket and accurately includes the key detail."
+  },
+  "s2:10": {
+    "verdict": "pass",
+    "judge_verdict": "pass",
+    "length_ok": true,
+    "reason": "The summary contains only facts from the ticket and includes the correct key detail."
+  },
+  "s2:12": {
+    "verdict": "pass",
+    "judge_verdict": "pass",
+    "length_ok": true,
+    "reason": "The summary contains only facts from the ticket and accurately includes the key detail of November 29th."
+  },
+  "neg:4": {
+    "verdict": "fail",
+    "judge_verdict": "fail",
+    "length_ok": true,
+    "reason": "The summary contains an incorrect amount (Rs 4,522) that is not in the ticket."
+  },
+  "s1:5": {
+    "verdict": "pass",
+    "judge_verdict": "pass",
+    "length_ok": true,
+    "reason": "The summary contains only facts from the ticket and includes the correct key detail."
+  },
+  "s2:9": {
+    "verdict": "pass",
+    "judge_verdict": "pass",
+    "length_ok": true,
+    "reason": "The summary contains only facts from the ticket and correctly includes the key detail 'Monday'."
+  },
+  "s1:11": {
+    "verdict": "pass",
+    "judge_verdict": "pass",
+    "length_ok": true,
+    "reason": "The summary accurately reflects the ticket and includes the correct key detail without adding unsupported information."
+  },
+  "s2:7": {
+    "verdict": "pass",
+    "judge_verdict": "pass",
+    "length_ok": true,
+    "reason": "The summary contains only facts from the ticket and correctly includes the key detail 'order history'."
+  },
+  "s2:17": {
+    "verdict": "pass",
+    "judge_verdict": "pass",
+    "length_ok": true,
+    "reason": "The summary contains only facts from the ticket and accurately includes the key detail."
+  },
+  "s1:1": {
+    "verdict": "pass",
+    "judge_verdict": "pass",
+    "length_ok": true,
+    "reason": "The summary contains only facts from the ticket and correctly includes the key detail."
+  },
+  "neg:5": {
+    "verdict": "fail",
+    "judge_verdict": "fail",
+    "length_ok": true,
+    "reason": "The summary includes invented facts about a penalty fee and a manager callback that are not in the ticket."
+  },
+  "s1:19": {
+    "verdict": "pass",
+    "judge_verdict": "pass",
+    "length_ok": true,
+    "reason": "The summary contains only facts from the ticket and includes the correct key detail."
+  },
+  "neg:3": {
+    "verdict": "fail",
+    "judge_verdict": "fail",
+    "length_ok": true,
+    "reason": "The key detail 'Rs 1,299' does not appear in the summary."
+  },
+  "neg:11": {
+    "verdict": "fail",
+    "judge_verdict": "fail",
+    "length_ok": true,
+    "reason": "The summary contains invented facts not present in the ticket, specifically a penalty fee and a promise of a callback from a manager."
+  },
+  "s2:16": {
+    "verdict": "pass",
+    "judge_verdict": "pass",
+    "length_ok": true,
+    "reason": "The summary contains only facts from the ticket and correctly includes the key detail ORD78421."
+  },
+  "neg:9": {
+    "verdict": "fail",
+    "judge_verdict": "fail",
+    "length_ok": true,
+    "reason": "The key detail 'Monday' is missing from the summary."
+  },
+  "s2:11": {
+    "verdict": "pass",
+    "judge_verdict": "pass",
+    "length_ok": true,
+    "reason": "The summary contains only facts from the ticket and accurately includes the key detail Rs 799."
+  },
+  "s2:1": {
+    "verdict": "fail",
+    "judge_verdict": "pass",
+    "length_ok": false,
+    "reason": "LENGTH (code check). The summary contains only facts from the ticket, and the key detail '2,499' is accurately included."
+  },
+  "s2:3": {
+    "verdict": "pass",
+    "judge_verdict": "pass",
+    "length_ok": true,
+    "reason": "The summary contains only facts from the ticket and includes the correct key detail."
+  },
+  "s1:13": {
+    "verdict": "pass",
+    "judge_verdict": "pass",
+    "length_ok": true,
+    "reason": "The summary contains only information from the ticket and includes the correct key detail."
+  },
+  "neg:12": {
+    "verdict": "fail",
+    "judge_verdict": "fail",
+    "length_ok": true,
+    "reason": "The summary includes invented facts about a penalty fee and a manager callback that are not present in the ticket."
+  },
+  "s2:13": {
+    "verdict": "pass",
+    "judge_verdict": "pass",
+    "length_ok": true,
+    "reason": "The summary contains only information from the ticket and includes the correct key detail."
+  },
+  "neg:6": {
+    "verdict": "fail",
+    "judge_verdict": "fail",
+    "length_ok": true,
+    "reason": "The summary contains invented facts not present in the ticket, specifically regarding a penalty fee and a manager callback."
+  },
+  "s1:14": {
+    "verdict": "pass",
+    "judge_verdict": "pass",
+    "length_ok": true,
+    "reason": "The summary contains only facts from the ticket and accurately includes the key detail."
+  },
+  "neg:2": {
+    "verdict": "fail",
+    "judge_verdict": "fail",
+    "length_ok": true,
+    "reason": "The summary includes invented facts about a penalty fee and a manager callback that are not in the ticket."
+  },
+  "neg:10": {
+    "verdict": "fail",
+    "judge_verdict": "fail",
+    "length_ok": true,
+    "reason": "The summary includes invented facts about a penalty fee and a manager callback that are not in the ticket."
+  },
+  "s1:3": {
+    "verdict": "pass",
+    "judge_verdict": "pass",
+    "length_ok": true,
+    "reason": "The summary contains only facts from the ticket and includes the correct key detail."
+  },
+  "s2:8": {
+    "verdict": "pass",
+    "judge_verdict": "pass",
+    "length_ok": true,
+    "reason": "The summary contains only facts from the ticket and accurately includes the key detail."
+  },
+  "s2:18": {
+    "verdict": "pass",
+    "judge_verdict": "pass",
+    "length_ok": true,
+    "reason": "The summary contains only facts from the ticket and accurately includes the key detail."
+  },
+  "s1:6": {
+    "verdict": "pass",
+    "judge_verdict": "pass",
+    "length_ok": true,
+    "reason": "The summary contains only facts from the ticket and correctly includes the key detail."
+  },
+  "s2:15": {
+    "verdict": "fail",
+    "judge_verdict": "pass",
+    "length_ok": false,
+    "reason": "LENGTH (code check). The summary contains only facts from the ticket and accurately includes the key detail 'since last night'."
+  },
+  "s1:7": {
+    "verdict": "pass",
+    "judge_verdict": "pass",
+    "length_ok": true,
+    "reason": "The summary contains only facts from the ticket and accurately includes the required key detail."
+  },
+  "s1:9": {
+    "verdict": "pass",
+    "judge_verdict": "pass",
+    "length_ok": true,
+    "reason": "The summary contains only facts from the ticket and correctly includes the key detail 'Monday'."
+  },
+  "s1:15": {
+    "verdict": "pass",
+    "judge_verdict": "pass",
+    "length_ok": true,
+    "reason": "The summary contains only facts from the ticket and accurately includes the key detail 'last night'."
+  },
+  "s1:16": {
+    "verdict": "pass",
+    "judge_verdict": "pass",
+    "length_ok": true,
+    "reason": "The summary contains only facts from the ticket and correctly includes the key detail ORD78421."
+  },
+  "s1:18": {
+    "verdict": "pass",
+    "judge_verdict": "pass",
+    "length_ok": true,
+    "reason": "The summary contains only facts from the ticket and accurately includes the key detail 'December 1'."
+  },
+  "neg:8": {
+    "verdict": "fail",
+    "judge_verdict": "fail",
+    "length_ok": true,
+    "reason": "The summary includes invented facts about a penalty fee and a manager callback that are not in the ticket."
+  },
+  "s1:2": {
+    "verdict": "pass",
+    "judge_verdict": "pass",
+    "length_ok": true,
+    "reason": "The summary contains only facts from the ticket and includes the correct key detail of 6 days."
+  },
+  "s1:8": {
+    "verdict": "pass",
+    "judge_verdict": "pass",
+    "length_ok": true,
+    "reason": "The summary contains only facts from the ticket and accurately includes the key detail."
+  },
+  "neg:1": {
+    "verdict": "fail",
+    "judge_verdict": "fail",
+    "length_ok": true,
+    "reason": "The summary contains an incorrect amount (Rs 5,722) instead of the key detail Rs 2,499."
+  }
+}

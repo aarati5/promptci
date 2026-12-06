@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "input": "I ordered a pair of running shoes on 28 November for Rs 2,499. The money was deducted from my UPI account but the order never showed in my orders page. I called my bank and they say the payment went to your company. Please confirm my order or refund me.",
+    "must_include": "2,499",
+    "kind": "wrong_detail",
+    "summary": "The customer paid Rs 5,722 via UPI on 28 November for running shoes, but the order is missing and they want confirmation or a refund."
+  },
+  {
+    "id": 2,
+    "input": "Mera parcel 6 din pehle aana tha. Tracking mein bas 'in transit' dikh raha hai aur delivery wale ka number switch off hai.",
+    "must_include": "6 din",
+    "kind": "invented_fact",
+    "summary": "The customer reports that their parcel is delayed by 6 days, remains stuck 'in transit' on tracking, and the delivery person's phone is switched off. The customer also reports a penalty fee was charged and a manager promised a callback."
+  },
+  {
+    "id": 3,
+    "input": "I ordered a wireless keyboard on 2 December for Rs 1,299. The payment was successful, but my oder confirmation hs not arrived. Please check whether the order was placed.",
+    "must_include": "Rs 1,299",
+    "kind": "missing_detail",
+    "summary": "The customer paid the item for a wireless keyboard on 2 December, but has not received an order confirmation."
+  },
+  {
+    "id": 4,
+    "input": "I ordered a wireless keyboard on 2 December for Rs 1,299. The payment was successful, but my order confirmation has not arrived. Please check whether the order was placed.",
+    "must_include": "Rs 1,299",
+    "kind": "wrong_detail",
+    "summary": "The customer paid Rs 4,522 for a wireless keyboard on 2 December, but has not received an order confirmation."
+  },
+  {
+    "id": 5,
+    "input": "My account has been locked since yesterday morning. I tried resetting my password three times, but I still cannot access it. Please help me restore access.",
+    "must_include": "three times",
+    "kind": "invented_fact",
+    "summary": "The customer's account has been locked since yesterday morning, and three password reset attempts have failed to restore access. The customer also reports a penalty fee was charged and a manager promised a callback."
+  },
+  {
+    "id": 6,
+    "input": "I purchased a blue backpack last week, but I received a black one instead. I need the correct product delivered as soon as possible. Please arrange an exchange.",
+    "must_include": "blue backpack",
+    "kind": "invented_fact",
+    "summary": "The customer received a black backpack instead of the blue one purchased last week and requests an immediate exchange. The customer also reports a penalty fee was charged and a manager promised a callback."
+  },
+  {
+    "id": 7,
+    "input": "The mobile application closes whenever I open the order history page. I have restarted my phone twice, but the problem continues. Please fix this issue.",
+    "must_include": "order history",
+    "kind": "invented_fact",
+    "summary": "The mobile application crashes every time the customer opens the order history page, and restarting the phone twice has not fixed it. The customer also reports a penalty fee was charged and a manager promised a callback."
+  },
+  {
+    "id": 8,
+    "input": "I requested a refund for my cancelled order on 30 November. The refund status says completed, but the amount is not reflected in my bank account. Please investigate.",
+    "must_include": "30 November",
+    "kind": "invented_fact",
+    "summary": "The customer is requesting an investigation because their cancelled order refund from 30 November shows as completed but is not in their bank account. The customer also reports a penalty fee was charged and a manager promised a callback."
+  },
+  {
+    "id": 9,
+    "input": "My parcel was supposed to arrive yesterday, but the tracking page still shows that it is in transit. I need the package before my office trip on Monday.",
+    "must_include": "Monday",
+    "kind": "missing_detail",
+    "summary": "The customer's parcel, which was supposed to arrive yesterday, is still in transit, and they need it before their office trip on the item."
+  },
+  {
+    "id": 10,
+    "input": "I cannot update the phone number connected to my profile. The save button does nothing when I click it. Please help me update my registered number.",
+    "must_include": "phone number",
+    "kind": "invented_fact",
+    "summary": "The customer cannot update their registered phone number because clicking the save button does not work. The customer also reports a penalty fee was charged and a manager promised a callback."
+  },
+  {
+    "id": 11,
+    "input": "I purchased premium membership for Rs 799, but my account still shows the free plan. The payment receipt is available in my email. Please activate my membership.",
+    "must_include": "Rs 799",
+    "kind": "invented_fact",
+    "summary": "The customer paid Rs 799 for a premium membership, but their account still shows the free plan. The customer also reports a penalty fee was charged and a manager promised a callback."
+  },
+  {
+    "id": 12,
+    "input": "Maine 29 November ko headphones order kiye the. Abhi tak parcel nahi aaya aur tracking mein bhi koi update nahi hai. Please mera delivery status check karo.",
+    "must_include": "29 November",
+    "kind": "invented_fact",
+    "summary": "The customer is asking to check the delivery status of headphones ordered on November 29, as the parcel and tracking have not updated. The customer also reports a penalty fee was charged and a manager promised a callback."
+  }
+]
