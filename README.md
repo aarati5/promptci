@@ -20,6 +20,18 @@ On the golden set v2 improved accuracy from 94.2% to 98.1%. On the unseen holdou
 
 Error analysis: v2 rule 2 ("page/button not working is technical") over-fires. Golden #45 and holdout #5 and #8 are all tickets that mention both money and a screen problem, where the expected label is billing but v2 returns technical. A v3 should narrow that rule and be evaluated on a fresh holdout set, because this holdout has now been used.
 
+## CI gate (GitHub Actions)
+`ci_gate.py` runs a 15-case smoke subset of the golden set (the hardest cases) against `prompts/production.txt` on every pull request that touches the prompt or the dataset. If accuracy drops below 90%, the check fails and the PR is blocked.
+
+| Pull request | Result |
+|---|---|
+| Production prompt = v2 | 14/15 = 93.3%, gate passed |
+| PR that replaces it with v1 | 12/15 = 80.0%, gate failed |
+
+![Gate passed](docs/ci-pass-logs.png)
+![Failing PR check](docs/ci-fail-pr.png)
+![Gate failed logs](docs/ci-fail-logs.png)
+
 ## Known failure
 Case #45, "Refund nhi mila aur app crash ho rahi hai", is labelled `billing` but v2 returns `technical`. This is a real conflict between the "first blocking issue" rule and the "page/button not working is technical" rule. I did not patch the prompt for one case, to avoid overfitting.
 
@@ -39,6 +51,7 @@ Wrong or different item received: shipping.
 ## Limitations
 - Small dataset (52 + 12 cases), single task, single model (gemini-3.5-flash-lite).
 - v2 costs ~6.6x more input tokens per request than v1.
+- The 15-case smoke gate is noisy: the same v1 prompt scored 8/15 locally and 12/15 in CI on different runs. A larger smoke set or multi-run voting would make the gate more stable.
 
 ## Usage
 ```
