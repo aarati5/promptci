@@ -13,7 +13,12 @@ CI-style evaluation harness for LLM prompts. Run a prompt version against a gold
 | Input tokens (52 cases x 3 runs) | 8.4k | 55.7k (~6.6x) |
 
 - Improved: #34, #47, #50. Regressed: #45.
-- Holdout set (12 unseen cases): TBD
+- Holdout set (12 cases, 3 runs, majority vote): v1 83.3% (10/12), v2 83.3% (10/12). v2 fixed #9 and #10 but broke #5 and #8.
+
+## Key finding: the v2 gain did not generalize
+On the golden set v2 improved accuracy from 94.2% to 98.1%. On the unseen holdout set both versions scored 83.3%. v2's rules were written after looking at golden-set failures, so golden acts as a dev set and its score overstates real performance.
+
+Error analysis: v2 rule 2 ("page/button not working is technical") over-fires. Golden #45 and holdout #5 and #8 are all tickets that mention both money and a screen problem, where the expected label is billing but v2 returns technical. A v3 should narrow that rule and be evaluated on a fresh holdout set, because this holdout has now been used.
 
 ## Known failure
 Case #45, "Refund nhi mila aur app crash ho rahi hai", is labelled `billing` but v2 returns `technical`. This is a real conflict between the "first blocking issue" rule and the "page/button not working is technical" rule. I did not patch the prompt for one case, to avoid overfitting.

@@ -1,0 +1,230 @@
+{
+  "prompt": "prompts/v2.txt",
+  "model": "gemini-3.5-flash-lite",
+  "accuracy": 0.8333333333333334,
+  "json_valid_rate": 1.0,
+  "stability": 1.0,
+  "runs_per_case": 3,
+  "avg_latency": 1.215,
+  "p95_latency": 1.959,
+  "total_in_tokens": 12894,
+  "total_out_tokens": 216,
+  "results": [
+    {
+      "id": 1,
+      "input": "The sign-in screen keeps refreshing before I can enter my details",
+      "expected": "technical",
+      "predicted": "technical",
+      "ok": true,
+      "json_valid": true,
+      "votes": [
+        "technical",
+        "technical",
+        "technical"
+      ],
+      "stable": true,
+      "latency": 1.959,
+      "in_tokens": 1080,
+      "out_tokens": 18,
+      "raw": "{\"category\": \"technical\"}"
+    },
+    {
+      "id": 2,
+      "input": "I need to replace the recovery email connected to my account",
+      "expected": "account",
+      "predicted": "account",
+      "ok": true,
+      "json_valid": true,
+      "votes": [
+        "account",
+        "account",
+        "account"
+      ],
+      "stable": true,
+      "latency": 1.146,
+      "in_tokens": 1074,
+      "out_tokens": 18,
+      "raw": "{\"category\": \"account\"}"
+    },
+    {
+      "id": 3,
+      "input": "My saved address and profile information disappeared after logging in",
+      "expected": "account",
+      "predicted": "account",
+      "ok": true,
+      "json_valid": true,
+      "votes": [
+        "account",
+        "account",
+        "account"
+      ],
+      "stable": true,
+      "latency": 1.137,
+      "in_tokens": 1071,
+      "out_tokens": 18,
+      "raw": "{\"category\": \"account\"}"
+    },
+    {
+      "id": 4,
+      "input": "The checkout page stops responding when I select my payment method",
+      "expected": "technical",
+      "predicted": "technical",
+      "ok": true,
+      "json_valid": true,
+      "votes": [
+        "technical",
+        "technical",
+        "technical"
+      ],
+      "stable": true,
+      "latency": 0.878,
+      "in_tokens": 1074,
+      "out_tokens": 18,
+      "raw": "{\"category\": \"technical\"}"
+    },
+    {
+      "id": 5,
+      "input": "The payment went through, but the confirmation screen never appeared",
+      "expected": "billing",
+      "predicted": "technical",
+      "ok": false,
+      "json_valid": true,
+      "votes": [
+        "technical",
+        "technical",
+        "technical"
+      ],
+      "stable": true,
+      "latency": 0.867,
+      "in_tokens": 1074,
+      "out_tokens": 18,
+      "raw": "{\"category\": \"technical\"}"
+    },
+    {
+      "id": 6,
+      "input": "The delivery address is incorrect and I also cannot access the tracking page",
+      "expected": "shipping",
+      "predicted": "shipping",
+      "ok": true,
+      "json_valid": true,
+      "votes": [
+        "shipping",
+        "shipping",
+        "shipping"
+      ],
+      "stable": true,
+      "latency": 0.979,
+      "in_tokens": 1080,
+      "out_tokens": 18,
+      "raw": "{\"category\": \"shipping\"}"
+    },
+    {
+      "id": 7,
+      "input": "My profile is locked and the application is also running slowly",
+      "expected": "account",
+      "predicted": "account",
+      "ok": true,
+      "json_valid": true,
+      "votes": [
+        "account",
+        "account",
+        "account"
+      ],
+      "stable": true,
+      "latency": 0.956,
+      "in_tokens": 1074,
+      "out_tokens": 18,
+      "raw": "{\"category\": \"account\"}"
+    },
+    {
+      "id": 8,
+      "input": "Mera refund nhi Aaya abhi tab aur order page open nhi ho raha app mein",
+      "expected": "billing",
+      "predicted": "technical",
+      "ok": false,
+      "json_valid": true,
+      "votes": [
+        "technical",
+        "technical",
+        "technical"
+      ],
+      "stable": true,
+      "latency": 2.221,
+      "in_tokens": 1092,
+      "out_tokens": 18,
+      "raw": "{\"category\": \"technical\"}"
+    },
+    {
+      "id": 9,
+      "input": "OTP aa hi nahi raha",
+      "expected": "account",
+      "predicted": "account",
+      "ok": true,
+      "json_valid": true,
+      "votes": [
+        "account",
+        "account",
+        "account"
+      ],
+      "stable": true,
+      "latency": 1.28,
+      "in_tokens": 1056,
+      "out_tokens": 18,
+      "raw": "{\"category\": \"account\"}"
+    },
+    {
+      "id": 10,
+      "input": "Payment karte waqt website freeze ho gayi aur paise bhi kat gaye",
+      "expected": "technical",
+      "predicted": "technical",
+      "ok": true,
+      "json_valid": true,
+      "votes": [
+        "technical",
+        "technical",
+        "technical"
+      ],
+      "stable": true,
+      "latency": 1.031,
+      "in_tokens": 1080,
+      "out_tokens": 18,
+      "raw": "{\"category\": \"technical\"}"
+    },
+    {
+      "id": 11,
+      "input": "Where can I download my GST invoice?",
+      "expected": "billing",
+      "predicted": "billing",
+      "ok": true,
+      "json_valid": true,
+      "votes": [
+        "billing",
+        "billing",
+        "billing"
+      ],
+      "stable": true,
+      "latency": 0.753,
+      "in_tokens": 1065,
+      "out_tokens": 18,
+      "raw": "{\"category\": \"billing\"}"
+    },
+    {
+      "id": 12,
+      "input": "I received a completely different item from the one I ordered",
+      "expected": "shipping",
+      "predicted": "shipping",
+      "ok": true,
+      "json_valid": true,
+      "votes": [
+        "shipping",
+        "shipping",
+        "shipping"
+      ],
+      "stable": true,
+      "latency": 1.375,
+      "in_tokens": 1074,
+      "out_tokens": 18,
+      "raw": "{\"category\": \"shipping\"}"
+    }
+  ]
+}
