@@ -8,6 +8,38 @@ CI-style evaluation harness for LLM prompts. Run a prompt version against a gold
 
 **Task under test:** support-ticket classification (billing / technical / account / shipping / other), including Hinglish tickets, typos, multi-issue tickets and a prompt-injection case.
 
+## How it works
+
+```mermaid
+flowchart LR
+    P["prompts/*.txt<br/>v1, v2, production"] --> R
+    D["data/golden.json<br/>data/holdout.json"] --> R
+    R["run_eval.py<br/>3 runs per case, temperature 0,<br/>majority vote"] --> L["Gemini API"]
+    L --> R
+    R --> O["results/*.json<br/>accuracy, stability, tokens, latency"]
+    O --> C["compare.py<br/>improved vs regressed cases"]
+    O --> S["Streamlit dashboard"]
+    PR["Pull request that changes<br/>prompts/production.txt"] --> A["GitHub Actions<br/>ci_gate.py, 15-case smoke set"]
+    A --> L
+    A --> G{"Accuracy 90% or more?"}
+    G -- yes --> OK["Check passes"]
+    G -- no --> X["Check fails, PR blocked"]
+```
+
+Judge calibration for the summarization task:
+
+```mermaid
+flowchart LR
+    T["data/summarize.json<br/>20 tickets"] --> GS["gen_summaries.py<br/>2 summarizer prompts"]
+    GS --> SM["40 real summaries"]
+    SM --> ALL["52 summaries"]
+    NG["make_negatives.py<br/>12 bad on purpose"] --> ALL
+    ALL --> H["label.py<br/>my pass/fail labels"]
+    ALL --> J["judge.py (j1) and judge2.py (j2)<br/>LLM judge, j2 adds a code length check"]
+    H --> AN["analyze.py<br/>agreement and kappa"]
+    J --> AN
+```
+
 ## Results (golden set, 52 cases, 3 runs per case, majority vote, temperature 0)
 
 | Metric | v1 (basic) | v2 (definitions + rules + examples) |
