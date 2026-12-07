@@ -1,5 +1,9 @@
 # PromptCI
 
+**Live dashboard:** https://promptci-ctjraep2baobqeazepzzfy.streamlit.app/ (free tier, may take a few seconds to wake up)
+
+![Dashboard](docs/dashboard.png)
+
 CI-style evaluation harness for LLM prompts. Run a prompt version against a golden dataset, compare it with the previous version, and see which cases improved or regressed.
 
 **Task under test:** support-ticket classification (billing / technical / account / shipping / other), including Hinglish tickets, typos, multi-issue tickets and a prompt-injection case.
