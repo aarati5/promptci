@@ -78,4 +78,5 @@ pip install -r requirements.txt
 python check_dataset.py data/golden.json
 python run_eval.py prompts/v2.txt data/golden.json 3
 python compare.py results/<v1 result>.json results/<v2 result>.json
+Run the tests (no API key needed): `python -m pytest -q`. They check dataset validity, that the holdout set does not overlap the golden set, that every prompt file is non-empty and has a `{ticket}` placeholder, and the output parser.
 ```
