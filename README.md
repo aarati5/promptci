@@ -20,6 +20,20 @@ On the golden set v2 improved accuracy from 94.2% to 98.1%. On the unseen holdou
 
 Error analysis: v2 rule 2 ("page/button not working is technical") over-fires. Golden #45 and holdout #5 and #8 are all tickets that mention both money and a screen problem, where the expected label is billing but v2 returns technical. A v3 should narrow that rule and be evaluated on a fresh holdout set, because this holdout has now been used.
 
+## LLM-judge calibration (summarization task)
+Task: summarize 20 support tickets with two prompts (a strict one-sentence prompt and a vague one). I labeled 52 summaries pass/fail myself against a written rubric (no invented facts, key detail present, at most 2 short sentences). 12 of them are synthetic bad summaries (wrong number, invented fact, missing detail) so the set has clear fails. Judges never saw my labels.
+
+| Judge | All (n=52) | Natural only (n=40) | Natural human-fails caught |
+|---|---|---|---|
+| j1: LLM judges everything | 88.5% agreement, kappa 0.73 | 85.0%, kappa 0.17 | 1 of 3 |
+| j2: LLM judges faithfulness, code checks length | 86.5%, kappa 0.68 | 82.5%, kappa -0.09 | 0 of 3 |
+
+Findings:
+- Both judges caught all 12 synthetic bad summaries, so they are reliable for gross errors (wrong numbers, invented facts).
+- On natural summaries neither judge caught my subtle fails, and only 3 of 40 natural summaries were failed by me, so kappa is unstable here.
+- j1 miscounted sentences, so I moved the length check into code (j2). Agreement did not improve: 3 of j2's 4 disagreements are 3-sentence summaries that I had passed, i.e. my own labels were not fully consistent with my rubric.
+- Takeaway: an LLM judge is useful as a screen for gross errors, not as a replacement for human review of subtle quality. With a single labeler there is no inter-rater baseline.
+
 ## CI gate (GitHub Actions)
 `ci_gate.py` runs a 15-case smoke subset of the golden set (the hardest cases) against `prompts/production.txt` on every pull request that touches the prompt or the dataset. If accuracy drops below 90%, the check fails and the PR is blocked.
 
